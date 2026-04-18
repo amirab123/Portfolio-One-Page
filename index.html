@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio One Page</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+<div id="app">
+
+  <!-- NAV -->
+  <nav class="bg-white shadow p-4 flex justify-between">
+    <h1 class="font-bold text-indigo-600">Mon Portfolio</h1>
+    <div class="space-x-4">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="text-center py-20 bg-indigo-600 text-white">
+    <h2 class="text-4xl font-bold">Bonjour 👋</h2>
+    <p class="mt-2">Je suis développeur Web (Vue.js & Tailwind)</p>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="p-10 max-w-4xl mx-auto">
+    <h2 class="text-2xl font-bold mb-4">À propos</h2>
+    <p>
+      Je suis passionné par le développement web et je crée des applications modernes avec Vue.js, PHP et React.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="p-10 bg-white">
+    <h2 class="text-2xl font-bold mb-4 text-center">Compétences</h2>
+
+    <div class="flex flex-wrap justify-center gap-4">
+      <span class="bg-indigo-100 px-4 py-2 rounded">HTML</span>
+      <span class="bg-indigo-100 px-4 py-2 rounded">CSS</span>
+      <span class="bg-indigo-100 px-4 py-2 rounded">JavaScript</span>
+      <span class="bg-indigo-100 px-4 py-2 rounded">Vue.js</span>
+      <span class="bg-indigo-100 px-4 py-2 rounded">Tailwind</span>
+      <span class="bg-indigo-100 px-4 py-2 rounded">PHP</span>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="p-10 max-w-5xl mx-auto">
+    <h2 class="text-2xl font-bold mb-6 text-center">Projets</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-4 shadow rounded-xl">
+        <h3 class="font-bold">Todo App</h3>
+        <p>Application Vue simple</p>
+      </div>
+
+      <div class="bg-white p-4 shadow rounded-xl">
+        <h3 class="font-bold">Mini Boutique</h3>
+        <p>Panier e-commerce Vue</p>
+      </div>
+
+      <div class="bg-white p-4 shadow rounded-xl">
+        <h3 class="font-bold">Portfolio</h3>
+        <p>Site personnel moderne</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="p-10 bg-indigo-50 text-center">
+    <h2 class="text-2xl font-bold mb-4">Contact</h2>
+
+    <p>Email : exemple@gmail.com</p>
+    <p>Téléphone : +1 000 000 000</p>
+
+    <button class="mt-4 bg-indigo-600 text-white px-4 py-2 rounded">
+      Envoyer un message
+    </button>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="text-center p-4 bg-white">
+    © 2026 Mon Portfolio
+  </footer>
+
+</div>
+
+</body>
+</html>
